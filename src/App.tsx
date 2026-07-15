@@ -56,7 +56,7 @@ const HealthcareApp = () => {
         {/* Premium Tab Navigation */}
         <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <div className="flex gap-0 overflow-x-auto">
-            {tabs.map((tab, index) => (
+            {tabs.map((tab) => (
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
@@ -372,7 +372,7 @@ const HealthcareApp = () => {
             Today's Appointments Schedule
           </h4>
           <div className="space-y-3">
-            {doctorAppointments.map((apt, idx) => (
+            {doctorAppointments.map((apt) => (
               <div key={apt.id} className="flex items-center justify-between p-4 bg-gradient-to-r from-slate-50 to-blue-50 rounded-lg hover:shadow-md transition-all border border-slate-100 hover:border-blue-300 group">
                 <div className="flex-1">
                   <div className="flex items-center gap-3">
